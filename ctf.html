@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CTF Writeups — Hxshem.962</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">~home</a></li>
+      <li><a href="bugbounty.html">~/bug-bounty</a></li>
+      <li><a href="ctf.html" class="active">~/ctf</a></li>
+      <li><a href="about.html">~/about</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">online</span>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="hero-bg-grid"></div>
+    <div class="page-hero-content">
+      <span class="section-tag">// /ctf</span>
+      <h1 class="page-title">CTF Writeups</h1>
+      <p class="page-subtitle">Step-by-step breakdowns of Capture the Flag challenges from competitions and online platforms.</p>
+    </div>
+  </div>
+
+  <!-- COMPETITION RESULTS -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-tag">// competitions</span>
+      <h2 class="section-title">Competition Results</h2>
+    </div>
+    <div class="comp-grid">
+
+      <div class="comp-card">
+        <div class="comp-header">
+          <span class="comp-badge badge-ieee">IEEE</span>
+          <span class="comp-stages">26 stages</span>
+        </div>
+        <h3 class="comp-title">IEEE CTF</h3>
+        <p class="comp-org">Amman Arab University — AAU</p>
+        <p class="comp-desc">Competed in the IEEE CTF hosted at Amman Arab University, completing 26 stages covering a wide range of security categories including web exploitation, reverse engineering, and forensics.</p>
+        <div class="comp-tags">
+          <span class="tag">Web</span>
+          <span class="tag">Reverse Engineering</span>
+          <span class="tag">Forensics</span>
+          <span class="tag">Crypto</span>
+        </div>
+        <div class="comp-score">
+          <span class="score-label">Stages Completed</span>
+          <span class="score-num">26</span>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-header">
+          <span class="comp-badge badge-aau">AAU</span>
+          <span class="comp-stages">5 stages</span>
+        </div>
+        <h3 class="comp-title">University CTF</h3>
+        <p class="comp-org">Al-Ahliyya Amman University — جامعة عمان الأهلية</p>
+        <p class="comp-desc">Competed in the CTF organized by Al-Ahliyya Amman University, solving 5 stages across various challenge categories in a competitive university-level environment.</p>
+        <div class="comp-tags">
+          <span class="tag">Web</span>
+          <span class="tag">OSINT</span>
+          <span class="tag">Misc</span>
+        </div>
+        <div class="comp-score">
+          <span class="score-label">Stages Completed</span>
+          <span class="score-num">5</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WRITEUPS -->
+  <section class="section section-dark">
+    <div class="section-header">
+      <span class="section-tag">// writeups</span>
+      <h2 class="section-title">Machine Writeups</h2>
+    </div>
+    <div class="ctf-grid">
+
+      <article class="ctf-card">
+        <div class="ctf-card-header">
+          <div class="ctf-platform-badge thm">TryHackMe</div>
+          <div class="ctf-difficulty diff-medium">Medium</div>
+        </div>
+        <h3 class="ctf-title">Cheese CTF</h3>
+        <p class="ctf-desc">Full compromise chain: LFI via PHP filter chains to read <code>/etc/passwd</code> and sensitive files, database credential extraction from source code, SQL injection auth bypass, and privilege escalation to root.</p>
+        <div class="ctf-techniques">
+          <span class="tag">LFI</span>
+          <span class="tag">PHP Filters</span>
+          <span class="tag">SQLi Bypass</span>
+          <span class="tag">PrivEsc</span>
+          <span class="tag">Linux</span>
+        </div>
+        <div class="ctf-path">
+          <span class="path-step">Recon</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">LFI</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Creds</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">SQLi</span>
+          <span class="path-arrow">→</span>
+          <span class="path-step">Root</span>
+        </div>
+      </article>
+
+      <article class="ctf-card ctf-placeholder">
+        <div class="ctf-card-header">
+          <div class="ctf-platform-badge htb">HackTheBox</div>
+          <div class="ctf-difficulty diff-hard">Hard</div>
+        </div>
+        <h3 class="ctf-title">Active Directory Lab</h3>
+        <p class="ctf-desc">Active Directory penetration testing including enumeration, Kerberoasting, and lateral movement across a full AD environment.</p>
+        <div class="ctf-techniques">
+          <span class="tag">Active Directory</span>
+          <span class="tag">Kerberoasting</span>
+          <span class="tag">Lateral Movement</span>
+        </div>
+        <div class="ctf-coming">
+          <span class="coming-soon">// writeup in progress</span>
+        </div>
+      </article>
+
+      <article class="ctf-card ctf-placeholder">
+        <div class="ctf-card-header">
+          <div class="ctf-platform-badge thm">TryHackMe</div>
+          <div class="ctf-difficulty diff-easy">Easy</div>
+        </div>
+        <h3 class="ctf-title">Web Exploitation Series</h3>
+        <p class="ctf-desc">A collection of web-based challenges covering SSRF, XSS, and command injection with step-by-step solutions.</p>
+        <div class="ctf-techniques">
+          <span class="tag">SSRF</span>
+          <span class="tag">XSS</span>
+          <span class="tag">Command Injection</span>
+        </div>
+        <div class="ctf-coming">
+          <span class="coming-soon">// writeup in progress</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo"><span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span></span>
+      <span class="footer-copy">Security researcher · Jordan · HackerOne: hxshem</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

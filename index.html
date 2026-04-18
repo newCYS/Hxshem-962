@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hxshem.962 — Security Researcher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">~home</a></li>
+      <li><a href="bugbounty.html">~/bug-bounty</a></li>
+      <li><a href="ctf.html">~/ctf</a></li>
+      <li><a href="about.html">~/about</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">online</span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-label">Security Researcher &amp; CTF Player</p>
+      <h1 class="hero-title">
+        <span class="title-line">HXSHEM</span>
+        <span class="title-line title-accent">.962</span>
+      </h1>
+      <p class="hero-desc">
+        Bug bounty hunter on HackerOne · CI/CD supply chain · IDOR · Blockchain node vulnerabilities · Based in Jordan
+      </p>
+      <div class="hero-cta">
+        <a href="bugbounty.html" class="btn btn-primary">View Reports</a>
+        <a href="ctf.html" class="btn btn-ghost">CTF Writeups</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">H1</span><span class="stat-label">HackerOne</span></div>
+        <div class="stat-divider">/</div>
+        <div class="stat"><span class="stat-num">JO</span><span class="stat-label">Jordan</span></div>
+        <div class="stat-divider">/</div>
+        <div class="stat"><span class="stat-num">CTF</span><span class="stat-label">Competitor</span></div>
+      </div>
+    </div>
+    <div class="hero-terminal">
+      <div class="terminal-bar">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">hxshem@kali:~$</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="t-prompt">$</span> whoami</p>
+        <p class="t-out">hxshem — bug bounty researcher</p>
+        <p><span class="t-prompt">$</span> cat skills.txt</p>
+        <p class="t-out">► CI/CD Supply Chain Attacks</p>
+        <p class="t-out">► IDOR &amp; Access Control</p>
+        <p class="t-out">► Blockchain Node Vulns</p>
+        <p class="t-out">► Web App Pentesting</p>
+        <p><span class="t-prompt">$</span> cat ctf.txt</p>
+        <p class="t-out">► IEEE AAU CTF — 26 stages</p>
+        <p class="t-out">► Al-Ahliyya Amman Univ — 5 stages</p>
+        <p class="t-blink"><span class="t-prompt">$</span> <span class="cursor">█</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="section-header">
+      <span class="section-tag">// featured</span>
+      <h2 class="section-title">Recent Findings</h2>
+    </div>
+    <div class="cards-grid">
+
+      <article class="card card-high">
+        <div class="card-top">
+          <span class="card-tag">Bug Bounty</span>
+          <span class="card-severity sev-critical">CVSS 9.3</span>
+        </div>
+        <h3 class="card-title">MetaMask Snaps — CI/CD Supply Chain</h3>
+        <p class="card-desc">Unauthenticated workflow trigger enabling token exfiltration via npm registry redirect in the snaps repository CI/CD pipeline.</p>
+        <div class="card-meta">
+          <span class="tag">CI/CD</span>
+          <span class="tag">Supply Chain</span>
+          <span class="tag">HackerOne</span>
+        </div>
+      </article>
+
+      <article class="card card-med">
+        <div class="card-top">
+          <span class="card-tag">Bug Bounty</span>
+          <span class="card-severity sev-high">Medium/High</span>
+        </div>
+        <h3 class="card-title">TRON java-tron — Protobuf OOM DoS</h3>
+        <p class="card-desc">Protobuf deserialization triggers out-of-memory crash on TRON blockchain nodes via a single unauthenticated packet.</p>
+        <div class="card-meta">
+          <span class="tag">Blockchain</span>
+          <span class="tag">DoS</span>
+          <span class="tag">HackerOne</span>
+        </div>
+      </article>
+
+      <article class="card card-ctf">
+        <div class="card-top">
+          <span class="card-tag">CTF</span>
+          <span class="card-severity sev-ctf">TryHackMe</span>
+        </div>
+        <h3 class="card-title">Cheese CTF — Full Compromise Chain</h3>
+        <p class="card-desc">LFI via PHP filter chains, credential extraction from source, SQLi bypass, and privilege escalation to root.</p>
+        <div class="card-meta">
+          <span class="tag">LFI</span>
+          <span class="tag">SQLi</span>
+          <span class="tag">PrivEsc</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="section-header">
+      <span class="section-tag">// expertise</span>
+      <h2 class="section-title">Attack Surface</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-item"><span class="skill-icon">⛓</span><span class="skill-name">Supply Chain</span></div>
+      <div class="skill-item"><span class="skill-icon">🔑</span><span class="skill-name">Access Control / IDOR</span></div>
+      <div class="skill-item"><span class="skill-icon">⛓</span><span class="skill-name">Blockchain Nodes</span></div>
+      <div class="skill-item"><span class="skill-icon">🌐</span><span class="skill-name">Web Application</span></div>
+      <div class="skill-item"><span class="skill-icon">🐧</span><span class="skill-name">Linux / Privilege Esc</span></div>
+      <div class="skill-item"><span class="skill-icon">🔍</span><span class="skill-name">CTF / Recon</span></div>
+      <div class="skill-item"><span class="skill-icon">📦</span><span class="skill-name">CI/CD Pipelines</span></div>
+      <div class="skill-item"><span class="skill-icon">💣</span><span class="skill-name">Vuln Research</span></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo"><span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span></span>
+      <span class="footer-copy">Security researcher · Jordan · HackerOne: hxshem</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

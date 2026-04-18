@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bug Bounty Reports — Hxshem.962</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">~home</a></li>
+      <li><a href="bugbounty.html" class="active">~/bug-bounty</a></li>
+      <li><a href="ctf.html">~/ctf</a></li>
+      <li><a href="about.html">~/about</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">online</span>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="hero-bg-grid"></div>
+    <div class="page-hero-content">
+      <span class="section-tag">// /bug-bounty</span>
+      <h1 class="page-title">Bug Bounty Reports</h1>
+      <p class="page-subtitle">Vulnerability research submitted via HackerOne. All findings are responsibly disclosed. Reports are kept private per platform policy.</p>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <span class="filter-label">Filter:</span>
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Critical</button>
+    <button class="filter-btn">High</button>
+    <button class="filter-btn">Medium</button>
+    <button class="filter-btn">CI/CD</button>
+    <button class="filter-btn">Blockchain</button>
+  </div>
+
+  <section class="section reports-section">
+    <div class="report-list">
+
+      <article class="report-card">
+        <div class="report-left">
+          <div class="report-sev sev-critical">
+            <span>9.3</span>
+            <span class="sev-label">CRITICAL</span>
+          </div>
+        </div>
+        <div class="report-body">
+          <div class="report-meta-row">
+            <span class="report-platform">HackerOne</span>
+            <span class="report-target">MetaMask / snaps</span>
+            <span class="report-status status-open">Submitted</span>
+          </div>
+          <h2 class="report-title">CI/CD Supply Chain — Unauthenticated Workflow Trigger + Token Exfiltration</h2>
+          <p class="report-summary">
+            The <code>snaps</code> repository used a GitHub Actions workflow triggered on <code>issue_comment</code> events with no authentication check. An attacker could comment on any open issue to trigger the pipeline, redirect npm registry traffic to a controlled server, and capture the CI token. Live trigger was confirmed during research.
+          </p>
+          <div class="report-tags">
+            <span class="tag">CI/CD</span>
+            <span class="tag">Supply Chain</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">npm</span>
+            <span class="tag">Token Exfil</span>
+          </div>
+          <div class="report-footer">
+            <span class="report-cvss">CVSS v3.1 · 9.3 · Critical</span>
+            <span class="report-private">// report private per HackerOne policy</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="report-card">
+        <div class="report-left">
+          <div class="report-sev sev-high">
+            <span>7.5</span>
+            <span class="sev-label">HIGH</span>
+          </div>
+        </div>
+        <div class="report-body">
+          <div class="report-meta-row">
+            <span class="report-platform">HackerOne</span>
+            <span class="report-target">TRON / java-tron</span>
+            <span class="report-status status-open">Reported</span>
+          </div>
+          <h2 class="report-title">Protobuf Deserialization Out-of-Memory DoS on Blockchain Nodes</h2>
+          <p class="report-summary">
+            A crafted Protobuf message sent to a <code>java-tron</code> node triggers unbounded memory allocation during deserialization, causing an OOM crash. A single packet from an unauthenticated attacker is sufficient to take down the node, with potential network-wide impact.
+          </p>
+          <div class="report-tags">
+            <span class="tag">Blockchain</span>
+            <span class="tag">Protobuf</span>
+            <span class="tag">DoS / OOM</span>
+            <span class="tag">java-tron</span>
+          </div>
+          <div class="report-footer">
+            <span class="report-cvss">CVSS · Medium/High · Est. $500–$3,000</span>
+            <span class="report-private">// report private per HackerOne policy</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="report-card">
+        <div class="report-left">
+          <div class="report-sev sev-info">
+            <span>INF</span>
+            <span class="sev-label">INFO</span>
+          </div>
+        </div>
+        <div class="report-body">
+          <div class="report-meta-row">
+            <span class="report-platform">HackerOne</span>
+            <span class="report-target">Notion Calendar</span>
+            <span class="report-status status-closed">Closed</span>
+          </div>
+          <h2 class="report-title">IDOR on POST /v2/getCalendars — Notion Provider Data Leakage</h2>
+          <p class="report-summary">
+            The <code>POST /v2/getCalendars</code> endpoint with <code>provider: notion</code> lacked ownership enforcement, allowing an authenticated attacker to enumerate calendar data belonging to other users by manipulating the request body.
+          </p>
+          <div class="report-tags">
+            <span class="tag">IDOR</span>
+            <span class="tag">Access Control</span>
+            <span class="tag">API</span>
+            <span class="tag">Notion</span>
+          </div>
+          <div class="report-footer">
+            <span class="report-cvss">Closed as Informative</span>
+            <span class="report-private">// report private per HackerOne policy</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo"><span class="bracket">[</span>hxshem<span class="accent">.962</span><span class="bracket">]</span></span>
+      <span class="footer-copy">Security researcher · Jordan · HackerOne: hxshem</span>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
